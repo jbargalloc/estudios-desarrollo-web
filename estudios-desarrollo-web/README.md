@@ -20,8 +20,7 @@ El contenido está organizado cronológicamente en los siguientes módulos:
 Para trabajar desde cualquiera de mis máquinas manteniéndolo todo sincronizado:
 
 1. **Antes de empezar:** Descargar cambios previos con `git pull`.
-   git status
-   git pull origin main
+   git status, git pull
 3. **Al finalizar la sesión:**
    ```bash
    git add .
