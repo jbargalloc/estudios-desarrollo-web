@@ -1,0 +1,16 @@
+# Configuraciones locales de VS Code
+.vscode/
+.vscode-shared/
+
+# Archivos temporales y de sistema
+.DS_Store
+*.log
+*.tmp
+
+# Entornos virtuales o dependencias futuras
+node_modules/
+
+# Otros
+.wget-hsts
+*.pem
+*.ppk
